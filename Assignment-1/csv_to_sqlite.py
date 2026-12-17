@@ -1,7 +1,9 @@
 import csv
 import sqlite3
 
-CSV_FILE = "users.csv"
+from pathlib import Path
+
+CSV_FILE = Path(__file__).with_name("users.csv")
 DB_FILE = "users.db"
 
 
