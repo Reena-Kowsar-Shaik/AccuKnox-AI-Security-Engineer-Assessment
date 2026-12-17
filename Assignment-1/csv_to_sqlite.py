@@ -4,7 +4,7 @@ import sqlite3
 from pathlib import Path
 
 CSV_FILE = Path(__file__).with_name("users.csv")
-DB_FILE = "users.db"
+DB_FILE = Path(__file__).with_name("users.db")
 
 
 connection = sqlite3.connect(DB_FILE)
